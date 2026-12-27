@@ -5,7 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Security and access controls — Filepad</title>
 <meta name="description" content="Understand personal workspace access, hidden text, automation permissions, and saved versions.">
-<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light dark">
+<script>(()=>{const t="filepad.theme",s=document.documentElement;function n(e){const a=e==="light"||e==="dark"?e:"system";s.dataset.theme=a;const c=document.querySelector('select[name="theme"]');c instanceof HTMLSelectElement&&(c.value=a)}function o(){try{n(localStorage.getItem(t))}catch{n("system")}}o();document.addEventListener("DOMContentLoaded",()=>{const e=document.querySelector('select[name="theme"]');e instanceof HTMLSelectElement&&(e.value=s.dataset.theme??"system",e.addEventListener("change",()=>{n(e.value);try{e.value==="system"?localStorage.removeItem(t):localStorage.setItem(t,e.value)}catch{}}))});window.addEventListener("storage",e=>{(e.key===t||e.key===null)&&o()});window.addEventListener("pageshow",e=>{e.persisted&&o()});})();
+</script>
 <link rel="canonical" href="https://filepad.ai/security/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Filepad">
@@ -18,7 +20,7 @@
 <link rel="apple-touch-icon" href="../assets/filepad-192.png">
 <link rel="preload" as="font" type="font/woff2" href="../assets/geist.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="../assets/dm-sans.woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/site.css?v=fcaf642713">
 <script defer src="../assets/site.js"></script>
 </head>
 <body>
@@ -36,7 +38,14 @@
     <div><a href="../blog/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 3h16v12l-6 6H4zM14 21v-6h6M8 8h8m-8 4h4"/></svg>Field notes</a><a href="../security/" aria-current="page"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 2q4 3 9 3c0 9-1 13-9 17C4 18 3 14 3 5q5 0 9-3Zm-4 10 3 3 5-6"/></svg>Security</a><a href="../about/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M15 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0M3 21v-2a5 5 0 0 1 5-5h6a5 5 0 0 1 5 5v2M18 4a4 4 0 0 1 0 7m1 4q3 1 3 5"/></svg>About Filepad</a></div></details>
       <a class="phone-contact" href="https://app.filepad.ai/">Log in</a>
     </nav>
-    <div class="nav-actions"><a href="https://app.filepad.ai/">Log in</a><a class="button" href="https://app.filepad.ai/">Get started free<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+    <div class="nav-actions"><a href="https://app.filepad.ai/">Log in</a>
+      <label class="appearance" title="Theme">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 4h16q2 0 2 2v10q0 2-2 2H4q-2 0-2-2V6q0-2 2-2ZM12 18v3m-4 0h8"/></svg><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></svg><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M21 13A9 9 0 0 1 11 3a9.1 9.1 0 1 0 10 10Z"/></svg>
+        <select name="theme" aria-label="Theme">
+          <option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option>
+        </select>
+      </label>
+      <a class="button" href="https://app.filepad.ai/">Get started free<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
   </div></header>
 <main id="main"><section class="intro wrap"><span class="label">Security</span><h1>Know what can access your files.</h1><p>Filepad gives you controls over your workspace, what FilepadAI can see, and the actions an automation can take.</p></section><section class="wrap section faq"><div><h2>Access controls</h2><a class="text-link" href="../docs/security/overview/">Read the guide <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
     <div class="questions"><details><summary>Who can open my workspace?<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><p>Each workspace has one owner. Projects group files within your workspace. Linking a file to a project keeps the same access rules.</p></details><details><summary>What does FilepadAI see?<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><p>A request can send relevant workspace content to the model provider. Hide files or selected text before starting a conversation. Check attachments and any copies you share separately.</p></details><details><summary>What does hiding text do?<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><p>FilepadAI sees a label for the words you hide. The original text stays visible in the file, including when you export or print it.</p></details><details><summary>What can an automation change?<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><p>Review the actions and files requested before turning it on. Check the run history to see what happened. Pause an automation to prevent future runs.</p></details><details><summary>Can I go back to an earlier version?<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><p>Save a version before a major revision. You can return to it and restore its content as a new working copy.</p></details></div></section>

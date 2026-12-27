@@ -6,7 +6,6 @@
   font-size: 14px;
 }
 .window {
-  --wash: #e8f1ff;
   --row: 46px;
   overflow: hidden;
   height: 676px;
@@ -18,8 +17,8 @@
   box-shadow:
     0 22px 65px #213d5c21,
     0 3px 14px #081f3a1f,
-    0 0 0 6px #ffffff6b,
-    0 0 0 7px #ffffffa8;
+    0 0 0 6px light-dark(#ffffff6b, #b4d5ff1c),
+    0 0 0 7px light-dark(#ffffffa8, #d1e1ff42);
 }
 .window :focus-visible {
   outline-offset: -3px;
@@ -30,7 +29,7 @@
 .window .icon {
   stroke-width: 1.65;
 }
-.window button:hover {
+.window button:where(:not(.file-tabs button)):hover {
   background: var(--mist);
 }
 .workspace-bar,
@@ -56,7 +55,6 @@
 }
 .workspace-bar,
 .pane-title,
-.file-tabs,
 .tools-row {
   height: var(--row);
   flex: none;
@@ -80,8 +78,8 @@
   width: min(36%, 400px);
   margin-left: auto;
   border: 1px solid var(--line);
-  background: #f7f8fa;
-  color: #697584;
+  background: var(--mist);
+  color: var(--muted);
   height: 33px;
   padding: 0 10px;
   font-size: 13px;
@@ -102,7 +100,7 @@
 }
 .workspace-bar [aria-expanded='true'],
 .switches [aria-expanded='true'],
-.window button[aria-pressed='true']:hover {
+.window button[aria-pressed='true']:where(:not(.file-tabs button)):hover {
   color: var(--blue);
   background: var(--wash);
 }
@@ -190,12 +188,17 @@
 .window [data-file='sheet'] .icon {
   color: var(--green);
 }
-.window [data-file='document'] .icon,
-.window [data-file='diagram'] .icon {
+.window [data-file='document'] .icon {
   color: var(--blue);
 }
+.window [data-file='note'] .icon {
+  color: light-dark(#97600d, #eab85e);
+}
 .window [data-file='presentation'] .icon {
-  color: #b95525;
+  color: light-dark(#b54466, #ee91aa);
+}
+.window [data-file='diagram'] .icon {
+  color: light-dark(#7045b5, #b79aef);
 }
 .panels .drawer {
   position: absolute;
@@ -227,7 +230,7 @@
 }
 .answer > div:first-child {
   width: fit-content;
-  background: #f5f6f8;
+  background: var(--mist);
   margin: 0 0 24px auto;
   padding: 11px 14px;
   border-radius: 13px 13px 3px 13px;
@@ -264,7 +267,7 @@
   color: var(--muted);
   padding: 0 14px;
   gap: 16px;
-  background: #fafafa;
+  background: var(--panel);
   border: 1px solid var(--line);
   border-radius: 15px;
   box-shadow: 0 4px 20px #11233a18;
@@ -276,30 +279,85 @@
   container-type: inline-size;
   flex: 1;
 }
+/* Keep the app's 8px overlap and curved base even when a compact view hides some files. */
 .file-tabs {
+  --strip: light-dark(#f7f7f7, var(--panel));
+  --overlap: 22px;
+  height: var(--row);
+  padding-left: var(--overlap);
   gap: 0;
+  isolation: isolate;
+  background: var(--strip);
+  box-shadow: inset 0 -1px var(--line);
   font-size: 13px;
 }
 .file-tabs button {
+  --face: color-mix(in srgb, var(--ink) 5%, var(--strip));
+  --edge: light-dark(#ddd, var(--line));
+  position: relative;
+  z-index: 0;
   min-width: 0;
-  padding: 0 14px;
+  margin-left: calc(-1 * var(--overlap));
+  padding: 6px 23px 0;
+  gap: 6px;
   height: 100%;
-  border-right: 1px solid var(--line);
   color: var(--muted);
+}
+.file-tabs button::before,
+.file-tabs button::after {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  z-index: -1;
+}
+.file-tabs button::before {
+  inset: 8px 7px 0;
+  border: 1px solid var(--edge);
+  border-radius: 8px 8px 0 0;
+  background: var(--face);
+}
+.file-tabs button::after {
+  --curve: transparent 6.7px, var(--edge) 7.4px, var(--face) 8.5px;
+  inset: auto 0 0;
+  height: 8px;
+  background:
+    radial-gradient(circle at top left, var(--curve)) left bottom / 8px 8px no-repeat,
+    radial-gradient(circle at top right, var(--curve)) right bottom / 8px 8px no-repeat;
 }
 .file-tabs span {
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
 }
+.file-tabs button:hover {
+  --face: var(--strip);
+  z-index: 1;
+}
 .file-tabs [aria-pressed='true'] {
+  --face: var(--paper);
+  --edge: light-dark(#b5b5b5, #495d76);
+  z-index: 2;
   color: var(--ink);
-  font-weight: 550;
-  box-shadow: inset 0 2px var(--blue);
+  font-weight: 600;
   flex: none;
 }
-.file-tabs button:nth-child(n + 4)[aria-pressed='false'] {
-  display: none;
+.file-tabs [aria-pressed='true']::before {
+  top: 4px;
+  border-top-color: var(--blue);
+  border-bottom-color: transparent;
+  box-shadow: inset 0 1px var(--blue);
+}
+.file-tabs button:focus-visible {
+  outline: none;
+}
+.file-tabs button:focus-visible::before {
+  outline: 2px solid var(--blue);
+  outline-offset: -2px;
+}
+@container (max-width: 619px) {
+  .file-tabs button:nth-child(n + 4)[aria-pressed='false'] {
+    display: none;
+  }
 }
 .screen {
   height: calc(100% - var(--row));
@@ -326,7 +384,7 @@
   flex: 1;
   min-height: 0;
   overflow: auto;
-  background: #f8fafc;
+  background: light-dark(#f8fafc, #111d2d);
 }
 .status-row {
   flex: none;
@@ -342,11 +400,11 @@
 .minutes {
   width: min(93%, 610px);
   margin: 16px auto 0;
-  border: 1px solid #d2dbe4;
+  border: 1px solid var(--line);
   box-shadow: 0 1px 4px #18385208;
   background: var(--paper);
   padding: clamp(18px, 4.5cqw, 30px) clamp(20px, 5.5cqw, 36px);
-  color: #152639;
+  color: var(--ink);
   font:
     clamp(14px, 2.52cqw, 16px)/1.45 DM,
     sans-serif;
@@ -458,7 +516,7 @@
 }
 .flow li {
   background: var(--paper);
-  border: 1px solid #9babbe;
+  border: 1px solid light-dark(#9babbe, #657b97);
   border-radius: 5px;
   padding: 16px 26px;
   position: relative;
@@ -500,7 +558,7 @@
   font-size: 13px;
 }
 .formula span {
-  border: 1px solid #d1d9e2;
+  border: 1px solid var(--line);
   border-radius: 6px;
   padding: 5px 9px;
   min-width: 12%;
@@ -534,7 +592,7 @@
 .worksheet thead td,
 .blank-rows span {
   color: var(--muted);
-  background: #f8fafc;
+  background: light-dark(#f8fafc, #111d2d);
   font-size: 12px;
   font-weight: 450;
 }
@@ -569,7 +627,7 @@
   box-shadow: inset 0 0 0 2px #80bfff;
 }
 .worksheet tbody tr:last-child td {
-  background: #f2f7fd;
+  background: var(--mist);
   font-weight: 650;
 }
 .worksheet button[aria-pressed='true'] {
@@ -582,8 +640,8 @@
 }
 .worksheet th.selected,
 .worksheet tr:has([aria-pressed='true']) th {
-  background: #dceaff;
-  color: #164388;
+  background: var(--wash);
+  color: light-dark(#164388, #bad6ff);
   font-weight: 600;
 }
 .plot {
@@ -604,11 +662,11 @@
   height: var(--cell);
 }
 .spend {
-  --spent: #3979cd;
-  --left: #add6fa;
+  --spent: light-dark(#3979cd, #4b91e6);
+  --left: light-dark(#add6fa, #aad5ff);
   position: relative;
-  background: white;
-  border: 1px solid #cdd7e2;
+  background: var(--panel);
+  border: 1px solid var(--line);
   padding: 14px 4% 20px;
   font-size: 13px;
   text-align: center;
@@ -681,7 +739,7 @@
 .switches button:hover,
 .switches button[aria-pressed='true'] {
   color: var(--blue);
-  background: #e8f1ff;
+  background: var(--wash);
 }
 .preview figcaption {
   margin-top: 14px;
@@ -707,11 +765,11 @@
 }
 .guide button {
   border: 1px solid var(--line);
-  background: white;
+  background: var(--panel);
 }
 .guide .next {
   background: var(--ink);
-  color: white;
+  color: var(--paper);
   padding-inline: 18px;
 }
 .guide button:disabled {
@@ -721,6 +779,8 @@
 
 /* Keep the same interactive workspace in the dialog. */
 .preview dialog {
+  color: var(--ink);
+  background: var(--paper);
   padding: 0;
   border: 0;
   border-radius: 14px;
@@ -738,10 +798,6 @@ body:has(.preview dialog[open]) {
   overflow: hidden;
 }
 @container (max-width: 540px) {
-  .file-tabs button {
-    padding: 0 9px;
-    gap: 5px;
-  }
   .file-tabs:has(:nth-child(n + 4)[aria-pressed='true']) button:first-child {
     display: none;
   }

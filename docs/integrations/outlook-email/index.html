@@ -5,7 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Use Outlook email with FilepadAI — Filepad Docs</title>
 <meta name="description" content="Find an email, save an attachment and review a reply before sending.">
-<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light dark">
+<script>(()=>{const t="filepad.theme",s=document.documentElement;function n(e){const a=e==="light"||e==="dark"?e:"system";s.dataset.theme=a;const c=document.querySelector('select[name="theme"]');c instanceof HTMLSelectElement&&(c.value=a)}function o(){try{n(localStorage.getItem(t))}catch{n("system")}}o();document.addEventListener("DOMContentLoaded",()=>{const e=document.querySelector('select[name="theme"]');e instanceof HTMLSelectElement&&(e.value=s.dataset.theme??"system",e.addEventListener("change",()=>{n(e.value);try{e.value==="system"?localStorage.removeItem(t):localStorage.setItem(t,e.value)}catch{}}))});window.addEventListener("storage",e=>{(e.key===t||e.key===null)&&o()});window.addEventListener("pageshow",e=>{e.persisted&&o()});})();
+</script>
 <link rel="canonical" href="https://filepad.ai/docs/integrations/outlook-email/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Filepad">
@@ -18,7 +20,7 @@
 <link rel="apple-touch-icon" href="../../../assets/filepad-192.png">
 <link rel="preload" as="font" type="font/woff2" href="../../../assets/geist.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="../../../assets/dm-sans.woff2" crossorigin>
-<link rel="stylesheet" href="../../../assets/site.css">
+<link rel="stylesheet" href="../../../assets/site.css?v=fcaf642713">
 <script defer src="../../../assets/site.js"></script>
 </head>
 <body>
@@ -36,7 +38,14 @@
     <div><a href="../../../blog/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 3h16v12l-6 6H4zM14 21v-6h6M8 8h8m-8 4h4"/></svg>Field notes</a><a href="../../../security/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 2q4 3 9 3c0 9-1 13-9 17C4 18 3 14 3 5q5 0 9-3Zm-4 10 3 3 5-6"/></svg>Security</a><a href="../../../about/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M15 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0M3 21v-2a5 5 0 0 1 5-5h6a5 5 0 0 1 5 5v2M18 4a4 4 0 0 1 0 7m1 4q3 1 3 5"/></svg>About Filepad</a></div></details>
       <a class="phone-contact" href="https://app.filepad.ai/">Log in</a>
     </nav>
-    <div class="nav-actions"><a href="https://app.filepad.ai/">Log in</a><a class="button" href="https://app.filepad.ai/">Get started free<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+    <div class="nav-actions"><a href="https://app.filepad.ai/">Log in</a>
+      <label class="appearance" title="Theme">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 4h16q2 0 2 2v10q0 2-2 2H4q-2 0-2-2V6q0-2 2-2ZM12 18v3m-4 0h8"/></svg><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></svg><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M21 13A9 9 0 0 1 11 3a9.1 9.1 0 1 0 10 10Z"/></svg>
+        <select name="theme" aria-label="Theme">
+          <option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option>
+        </select>
+      </label>
+      <a class="button" href="https://app.filepad.ai/">Get started free<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
   </div></header>
 <main id="main"><div class="library wrap"><aside class="directory"><a class="docs-home" href="../../../docs/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15"/></svg> Filepad Docs</a>
     <details open><summary>Browse docs <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><strong>Getting started</strong><a href="../../../docs/getting-started/quickstart/">Create your first workspace</a><a href="../../../docs/getting-started/core-concepts/">Files, projects and workspaces</a><a href="../../../docs/guides/workspace-setup/">Plan a project around existing files</a><strong>Files and editors</strong><a href="../../../docs/guides/writing-in-filepad/">Go from a note to a finished document</a><a href="../../../docs/files/supported-formats/">Supported files and MIME types</a><a href="../../../docs/files/clone-engines/">How the clone engines work</a><a href="../../../docs/files/sheets/">Build and check a budget sheet</a><a href="../../../docs/files/slides-and-diagrams/">Present a plan or draw a process</a><a href="../../../docs/files/pdf/">Work with PDFs</a><strong>FilepadAI</strong><a href="../../../docs/guides/references-and-tags/">Mention a file with @</a><a href="../../../docs/guides/findings/">Check an answer from FilepadAI</a><a href="../../../docs/guides/reviewing-diffs-and-approvals/">Review changes and approvals</a><a href="../../../docs/security/overview/">Control what FilepadAI sees</a><strong>Automations</strong><a href="../../../docs/guides/first-automation/">Schedule a daily reminder</a><a href="../../../docs/guides/workflow-connector-configs/">Test and turn on an automation</a><strong>Integrations</strong><a href="../../../docs/integrations/overview/">Connect an account</a><a href="../../../docs/integrations/calendars/">Google and Outlook calendars</a><a href="../../../docs/integrations/outlook-email/" aria-current="page">Use Outlook email with FilepadAI</a><a href="../../../docs/integrations/onedrive/">Import a OneDrive file</a><strong>Developer resources</strong><a href="../../../docs/guides/connecting-an-agent/">MCP tools for Filepad</a><a href="../../../docs/api/">Developer access</a><a href="../../../docs/integrations/api-v1/">Agent Access v1</a><a href="../../../docs/changelog/">Documentation updates</a></details></aside><article class="manual">
