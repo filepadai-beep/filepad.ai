@@ -381,6 +381,11 @@ nav {
   box-shadow: 0 20px 56px #1c345821;
   font-size: 15px;
 }
+.analytics h2 {
+  font-size: 18px;
+  letter-spacing: -0.03em;
+  margin-bottom: 6px;
+}
 .analytics a {
   color: var(--blue);
   text-decoration: underline;
