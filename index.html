@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Filepad — One workspace for your files and AI</title>
-<meta name="description" content="Write documents, build sheets, and plan projects with FilepadAI in one personal workspace. Try an interactive example.">
+<meta name="description" content="Keep your documents, spreadsheets and tasks together. Try a sample project with FilepadAI and explore integrations with ChatGPT, Claude and Codex.">
 <meta name="color-scheme" content="light dark">
-<script>(()=>{const t="filepad.theme",s=document.documentElement;function n(e){const a=e==="light"||e==="dark"?e:"system";s.dataset.theme=a;const c=document.querySelector('select[name="theme"]');c instanceof HTMLSelectElement&&(c.value=a)}function o(){try{n(localStorage.getItem(t))}catch{n("system")}}o();document.addEventListener("DOMContentLoaded",()=>{const e=document.querySelector('select[name="theme"]');e instanceof HTMLSelectElement&&(e.value=s.dataset.theme??"system",e.addEventListener("change",()=>{n(e.value);try{e.value==="system"?localStorage.removeItem(t):localStorage.setItem(t,e.value)}catch{}}))});window.addEventListener("storage",e=>{(e.key===t||e.key===null)&&o()});window.addEventListener("pageshow",e=>{e.persisted&&o()});})();
+<script>(()=>{const n="filepad.theme",r=document.documentElement;function a(e){const t=e==="light"||e==="dark"?e:"system";r.dataset.theme=t;const o=document.querySelector('select[name="theme"]');o instanceof HTMLSelectElement&&(o.value=t)}function c(){try{a(localStorage.getItem(n))}catch{a("system")}}c();document.addEventListener("DOMContentLoaded",()=>{const e=document.querySelector('select[name="theme"]');e instanceof HTMLSelectElement&&(e.value=r.dataset.theme??"system",e.addEventListener("change",()=>{a(e.value);try{e.value==="system"?localStorage.removeItem(n):localStorage.setItem(n,e.value)}catch(t){if(!(t instanceof DOMException&&(t.name==="QuotaExceededError"||t.name==="SecurityError")))throw t}}))});window.addEventListener("storage",e=>{(e.key===n||e.key===null)&&c()});window.addEventListener("pageshow",e=>{e.persisted&&c()});})();
 </script>
 <link rel="canonical" href="https://filepad.ai/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Filepad">
 <meta property="og:title" content="Filepad — One workspace for your files and AI">
-<meta property="og:description" content="Write documents, build sheets, and plan projects with FilepadAI in one personal workspace. Try an interactive example.">
+<meta property="og:description" content="Keep your documents, spreadsheets and tasks together. Try a sample project with FilepadAI and explore integrations with ChatGPT, Claude and Codex.">
 <meta property="og:url" content="https://filepad.ai/">
 <meta property="og:image" content="https://filepad.ai/assets/filepad-512.png">
 <meta name="twitter:card" content="summary">
@@ -20,9 +20,9 @@
 <link rel="apple-touch-icon" href="./assets/filepad-192.png">
 <link rel="preload" as="font" type="font/woff2" href="./assets/geist.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="./assets/dm-sans.woff2" crossorigin>
-<link rel="stylesheet" href="./assets/site.css?v=8d21139583">
+<link rel="stylesheet" href="./assets/site.css">
 <script defer src="./assets/site.js"></script>
-<script defer src="./assets/analytics.js?v=d3664b88b6"></script>
+<script defer src="./assets/analytics.js"></script>
 </head>
 <body>
 <a href="#main" class="skip">Skip to content</a>
@@ -31,7 +31,7 @@
     <button class="menu-toggle" aria-controls="navigation" aria-expanded="false" aria-label="Menu"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 7h18M3 17h18"/></svg><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
     <nav id="navigation" aria-label="Main">
       <details class="nav-group" name="navigation"><summary>Product<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
-    <div><a href="./workspace/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M2 6q0-2 2-2h5l2 2h9q2 0 2 2v10q0 2-2 2H4q-2 0-2-2zM2 9h20"/></svg>Workspace</a><a href="./projects/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 5h18v16H3zM3 10h18M8 3v4m8-4v4m-9 7h2m3 0h2"/></svg>Projects & calendar</a><a href="./automations/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M14 2 4 14h7l-1 8L20 10h-7z"/></svg>Automations</a><a href="./tour/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0 M10 8.5v7l5.5-3.5z"/></svg>Product tour</a></div></details>
+    <div><a href="./workspace/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M2 6q0-2 2-2h5l2 2h9q2 0 2 2v10q0 2-2 2H4q-2 0-2-2zM2 9h20"/></svg>Workspace</a><a href="./projects/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 5h18v16H3zM3 10h18M8 3v4m8-4v4m-9 7h2m3 0h2"/></svg>Projects & calendar</a><a href="./automations/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M14 2 4 14h7l-1 8L20 10h-7z"/></svg>Automations</a><a href="./tour/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0 M10 8.5v7l5.5-3.5z"/></svg>Product tour</a><a href="./integrations/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M14 2 4 14h7l-1 8L20 10h-7z"/></svg>Integrations</a></div></details>
       <a href="./agents/">FilepadAI</a>
       <a href="./pricing/">Pricing</a>
       <a href="./docs/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15"/></svg>Docs</a>
@@ -46,16 +46,16 @@
           <option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option>
         </select>
       </label>
-      <a class="button" href="https://app.filepad.ai/">Get started free<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+      <a class="button" href="./contact/#schedule">Book a demo<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
   </div></header>
 <main id="main"><section class="hero">
     <div class="hero-copy">
       <div class="scene"><img src="./assets/valley.webp" width="1672" height="941" fetchpriority="high" alt=""></div>
-      <h1>One workspace for<br>your files and AI.</h1>
-      <p>Write docs, build sheets, and plan projects with FilepadAI<br class="wide"> working right alongside you.</p>
-      <div class="actions"><a class="button" href="https://app.filepad.ai/">Get started free<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a class="button secondary" href="./tour/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0 M10 8.5v7l5.5-3.5z"/></svg>Take a tour</a></div>
+      <h1>Your files. Your AI.<br>One workspace.</h1>
+      <p>Create documents, build spreadsheets, and manage projects with<br class="wide"> FilepadAI or the AI tools you already use.</p>
+      <div class="actions"><a class="button" href="./contact/#schedule">Book a demo<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a class="button secondary" href="./tour/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0 M10 8.5v7l5.5-3.5z"/></svg>Try a sample project</a></div>
     </div>
-    <link rel="stylesheet" href="./assets/preview.css?v=57ec363937">
+    <link rel="stylesheet" href="./assets/preview.css">
   <script defer src="./assets/tour.js"></script>
   <figure class="preview" aria-label="Alpine launch sample workspace" >
 
@@ -85,7 +85,7 @@
       <b>Overview</b>
       <p>Introduce our new collection of guided alpine hikes with a field guide, a short film, and a community trail day on June 14.</p>
       <b>Launch checklist</b>
-      <ol><li>Confirm the route with our guides.</li><li>Approve the final campaign budget.</li><li>Send invitations to the hiking clubs.</li></ol>
+      <ol><li>Confirm the route with our guides.</li><li><span data-original>Approve the final campaign budget.</span><span data-revision hidden>Mia — Approve a $1,100 transfer to trail day before June 14. <button type="button" data-undo>Undo</button></span></li><li>Send invitations to the hiking clubs.</li></ol>
     </div></div>
     <div class="status-row" aria-hidden="true">Launch plan.docx<span>Document</span><span>Saved</span></div>
   </div><div class="screen" data-screen="sheet" hidden>
@@ -137,7 +137,7 @@
     <div class="sample-content"><div class="minutes">
       <strong>Launch meeting</strong><span>June 3</span>
       <b>Decisions</b>
-      <p>Keep the trail day on June 14. The film is ready. Sam needs the final trail map before sending invitations.</p>
+      <p>Trail day is June 14. Mia must approve any transfer between budgets. The film is ready. Sam needs the final trail map before sending invitations.</p>
       <b>Next steps</b>
       <ul><li><s>Alex — Confirm the route</s></li><li>Mia — Approve the campaign budget</li><li>Sam — Email the hiking clubs</li></ul>
     </div></div>
@@ -157,17 +157,14 @@
   </div>
         </div>
         <div class="ai" role="region" aria-label="Sample FilepadAI conversation">
-    <div class="pane-title">What’s left for launch? <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 2-6L3 9m0-6v6h6m3-2v6l3 2"/></svg><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 12h.2M12 12h.2M19 12h.2"/></svg></div>
+    <div class="pane-title">Trail day budget <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 2-6L3 9m0-6v6h6m3-2v6l3 2"/></svg><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 12h.2M12 12h.2M19 12h.2"/></svg></div>
     <div class="answer">
-      <div>What’s left for launch?</div>
+      <div>Can we spend the remaining $3,200 on trail day?</div>
       <b><i class="mark" aria-hidden="true"></i>FilepadAI</b>
-      <p>Two items are still open before <strong>June 14</strong>.</p>
-      <ol>
-        <li><strong>Approve the budget.</strong> Of the $12,000 planned, $8,800 is committed. That leaves <strong>$3,200</strong>.</li>
-        <li><strong>Send the invitations.</strong> Sam needs the final trail map before reaching out to the hiking clubs.</li>
-      </ol>
-      <p>The route is confirmed and the film is ready.</p>
+      <p>Only <strong>$2,100</strong> is available for trail day. The full project has $3,200 left after $8,800 in commitments.</p>
+      <p>Mia needs to approve moving <strong>$1,100</strong> from the film and field guide budgets before June 14.</p>
       <div class="sources"><button type="button" data-file="sheet"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 4h18v16H3zM3 9h18M3 14.5h18M9 9v11m6-11v11"/></svg>Budget</button><button type="button" data-file="note"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 3h16v12l-6 6H4zM14 21v-6h6M8 8h8m-8 4h4"/></svg>Meeting notes</button></div>
+      <button type="button" data-apply>Add Mia’s task to the launch plan</button>
     </div>
     <div class="ask" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg>Ask FilepadAI<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></div>
   </div>
@@ -186,16 +183,20 @@
     <div class="tools"><a href="./workspace/"><span class="art folder" aria-hidden="true"></span><h3>Workspace<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></h3><p>Keep the brief, budget, and presentation in one folder. Edit them side by side and save a version before a big change.</p></a><a href="./agents/"><span class="art plane" aria-hidden="true"></span><h3>FilepadAI<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></h3><p>Ask what changed, trace an answer back to a file, or turn the notes from your last meeting into a first draft.</p></a><a href="./projects/"><span class="art calendar" aria-hidden="true"></span><h3>Projects<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></h3><p>Link tasks to the files they depend on. Set due dates and reserve time for the work on your calendar.</p></a></div>
   </section>
   <section class="split wrap section">
+    <div><span class="label">Integration preview</span><h2>Keep working after the chat ends.</h2><p>Give ChatGPT, Claude or Codex access to a project folder. Review changes in Filepad and keep editing the same files when you switch tools.</p><a class="button secondary" href="./integrations/">Explore integrations<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
+    <span class="art plane" aria-hidden="true"></span>
+  </section>
+  <section class="split wrap section">
     <div><span class="label">Automations</span><h2>Automate the follow-up.</h2><p>Set a daily reminder to review open tasks, or have Filepad notify you when a new brief arrives. Test each step before you switch it on.</p><a class="button secondary" href="./automations/">Explore automations<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
     <img class="capture" loading="lazy" src="./assets/workspace/automation.svg" width="737" height="430" alt="Filepad automation draft for a daily 9 AM reminder to review launch tasks.">
   </section>
   <section class="wrap section faq"><div><h2>Common questions</h2><a class="text-link" href="./docs/">Browse the guides <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
     <div class="questions"><details><summary>What can I create in Filepad?<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><p>Create documents, notes, spreadsheets, presentations, and diagrams. You can also bring in PDFs and images and keep them with the rest of the project.</p></details><details><summary>Who can open my workspace?<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><p>Your workspace belongs to your account. You can export files to share the result with others while keeping your working files separate.</p></details><details><summary>How does FilepadAI work with my files?<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><p>Open a conversation beside your files. Ask FilepadAI to find a detail, compare two drafts, or edit a document. Review its activity and open the files to check the result.</p></details><details><summary>Can I use Filepad without AI?<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><p>Yes. You can write, edit, search, and organize your files directly. Open the assistant whenever you want help.</p></details><details><summary>Can I start for free?<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16M12 4v16"/></svg></summary><p>Yes. Start with the Free plan and use the included FilepadAI allowance. <a href="./pricing/">Compare plans</a> for workspace and usage limits.</p></details></div>
-  </section><section class="closing"><h2>Bring your next project<br>to Filepad.</h2><div class="actions"><a class="button" href="https://app.filepad.ai/">Get started free<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a class="button secondary" href="./tour/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0 M10 8.5v7l5.5-3.5z"/></svg>Take a tour</a></div></section></main>
+  </section><section class="closing"><h2>Bring your next project<br>to Filepad.</h2><div class="actions"><a class="button" href="./contact/#schedule">Book a demo<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a class="button secondary" href="./tour/"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0 M10 8.5v7l5.5-3.5z"/></svg>Try a sample project</a></div></section></main>
 <footer><div class="wrap">
     <div class="footer-nav">
       <div><a class="logo" href="./"><i class="mark" aria-hidden="true"></i>Filepad</a><p>One workspace for your files and AI.</p></div>
-      <div><strong>Product</strong><a href="./workspace/">Workspace</a><a href="./projects/">Projects & calendar</a><a href="./automations/">Automations</a><a href="./tour/">Product tour</a><a href="./agents/">FilepadAI</a></div><div><strong>Resources</strong><a href="./pricing/">Pricing</a><a href="./docs/">Docs</a><a href="./blog/">Field notes</a><a href="./security/">Security</a></div><div><strong>Company</strong><a href="./about/">About</a><a href="./contact/">Contact</a><a href="./contact/#schedule">Book a demo</a></div>
+      <div><strong>Product</strong><a href="./workspace/">Workspace</a><a href="./projects/">Projects & calendar</a><a href="./automations/">Automations</a><a href="./tour/">Product tour</a><a href="./integrations/">Integrations</a><a href="./agents/">FilepadAI</a></div><div><strong>Resources</strong><a href="./pricing/">Pricing</a><a href="./docs/">Docs</a><a href="./blog/">Field notes</a><a href="./security/">Security</a></div><div><strong>Company</strong><a href="./about/">About</a><a href="./contact/">Contact</a><a href="./contact/#schedule">Book a demo</a></div>
     </div>
     <div class="legal"><span>© 2026 Filepad, Inc.</span><a href="./privacy/">Privacy</a><a href="./terms/">Terms</a><a href="./dpa/">DPA</a><button class="analytics-choice" type="button" hidden>Cookie settings</button></div>
   </div></footer>

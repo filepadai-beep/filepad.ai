@@ -813,6 +813,19 @@ footer {
 .plans p {
   margin: 10px 0 24px;
 }
+.plans h2 + p {
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 0;
+}
+@media (min-width: 801px) {
+  .plans section {
+    display: grid;
+    grid-row: span 5;
+    grid-template-rows: subgrid;
+    row-gap: 0;
+  }
+}
 .plans ul {
   border-top: 1px solid var(--line);
   list-style: none;

@@ -949,3 +949,15 @@ body:has(.preview dialog[open]) {
     font-size: 12px;
   }
 }
+
+.answer [data-apply],
+.brief [data-undo] {
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.answer [data-apply] {
+  margin-top: 16px;
+  padding: 8px 0;
+  text-align: left;
+}

@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://filepad.ai/</loc></url>
+<url><loc>https://filepad.ai/integrations/</loc></url>
+<url><loc>https://filepad.ai/integrations/chatgpt/</loc></url>
+<url><loc>https://filepad.ai/integrations/claude/</loc></url>
+<url><loc>https://filepad.ai/integrations/codex/</loc></url>
 <url><loc>https://filepad.ai/tour/</loc></url>
 <url><loc>https://filepad.ai/workspace/</loc></url>
 <url><loc>https://filepad.ai/agents/</loc></url>
